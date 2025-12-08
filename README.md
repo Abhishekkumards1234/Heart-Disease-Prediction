@@ -11,6 +11,12 @@ This project aims to predict whether a person is likely to have **heart disease*
 [https://github.com/Abhishekkumards1234/Heart-Disease-Prediction.git](https://github.com/Abhishekkumards1234/Heart-Disease-Prediction.git)
 
 ---
+🎥 Project Demonstration
+
+Click below to watch the working demo of the project 👇
+
+🔗 Video:
+https://github.com/Abhishekkumards1234/Heart-Disease-Prediction/blob/main/video/Screen%20Recording%202025-12-06%20011924.mp4
 
 ## 📌 Project Overview
 
@@ -136,10 +142,5 @@ Feel free to ⭐ star the repository if you found it helpful.
 
 ---
 
-If you'd like, I can also create:
 
-✔ Project logo / badges
-✔ Requirements.txt
-✔ Web UI (Flask / Streamlit) for model deployment
 
-Would you like a **Streamlit web app** for this project? 🚀
