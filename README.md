@@ -18,6 +18,13 @@ Click below to watch the working demo of the project 👇
 🔗 Video:
 https://github.com/Abhishekkumards1234/Heart-Disease-Prediction/blob/main/video/Screen%20Recording%202025-12-06%20011924.mp4
 
+## 🎥 Project Demonstration
+
+Below is the working demo of the Heart Disease Prediction project ⬇️
+
+<img src="https://github.com/Abhishekkumards1234/Heart-Disease-Prediction/blob/main/video/ezgif-70da969f16da3fef.gif" width="700">
+
+
 ## 📌 Project Overview
 
 Heart disease is one of the leading causes of mortality globally. Early prediction can help reduce risk and improve medical decision-making.
