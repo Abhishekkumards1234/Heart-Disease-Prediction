@@ -1,5 +1,3 @@
-Below is a professional **README.md** you can directly copy-paste into your GitHub repository.
-(You can modify the author name and screenshots later if needed.)
 
 ---
 
@@ -11,12 +9,6 @@ This project aims to predict whether a person is likely to have **heart disease*
 [https://github.com/Abhishekkumards1234/Heart-Disease-Prediction.git](https://github.com/Abhishekkumards1234/Heart-Disease-Prediction.git)
 
 ---
-🎥 Project Demonstration
-
-Click below to watch the working demo of the project 👇
-
-🔗 Video:
-https://github.com/Abhishekkumards1234/Heart-Disease-Prediction/blob/main/video/Screen%20Recording%202025-12-06%20011924.mp4
 
 ## 🎥 Project Demonstration
 
